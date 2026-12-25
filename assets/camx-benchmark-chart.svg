@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" fill="none">
+  <defs>
+    <linearGradient id="bgc" x1="0" y1="0" x2="960" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="390" rx="16" fill="url(#bgc)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Empirical Benchmark Progression — Intel Image Classification</text>
+  <text x="36" y="65" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" fill="#94A3B8">Test-set classification accuracy comparing baseline training, CAMX iterations, and previous reported benchmark (92.40%)</text>
+
+  <!-- Plot Grid (y: 86% to 95%, top=98 bottom=310 -> 212px for 9% => 23.55px per 1%) -->
+  <g stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="88" y1="100" x2="600" y2="100"/>
+    <line x1="88" y1="152" x2="600" y2="152"/>
+    <line x1="88" y1="205" x2="600" y2="205"/>
+    <line x1="88" y1="258" x2="600" y2="258"/>
+    <line x1="88" y1="310" x2="600" y2="310"/>
+  </g>
+  <g font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11.5" fill="#64748B" text-anchor="end">
+    <text x="76" y="104">95%</text>
+    <text x="76" y="156">93%</text>
+    <text x="76" y="209">91%</text>
+    <text x="76" y="262">89%</text>
+    <text x="76" y="314">87%</text>
+  </g>
+
+  <!-- Reference line at 92.40% -> y = 100 + (95 - 92.4)*26.25 = 168.25 -->
+  <line x1="88" y1="168" x2="600" y2="168" stroke="#818CF8" stroke-width="1.4" stroke-dasharray="6 4" stroke-opacity="0.8"/>
+
+  <!-- Bars: 95% -> y=100, 87% -> y=310 (scale = 26.25 px per 1%) -->
+  <!-- Base Training: ~88.5% -> y = 270.6, h = 39.4 -->
+  <rect x="115" y="270" width="94" height="40" rx="8" fill="url(#b1)"/>
+  <text x="162" y="261" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#38BDF8">Base</text>
+  <text x="162" y="334" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12.5" fill="#CBD5E1">Base Training</text>
+
+  <!-- CAMX v1: ~90.4% -> y = 220.75, h = 89.25 -->
+  <rect x="235" y="221" width="94" height="89" rx="8" fill="url(#b2)"/>
+  <text x="282" y="212" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#34D399">CAMX v1</text>
+  <text x="282" y="334" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12.5" fill="#CBD5E1">CAMX v1</text>
+
+  <!-- World Record: 92.40% -> y = 168.25, h = 141.75 -->
+  <rect x="355" y="168" width="94" height="142" rx="8" fill="url(#b3)"/>
+  <text x="402" y="159" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="13.5" font-weight="700" fill="#A5B4FC">92.40%</text>
+  <text x="402" y="334" text-anchor="middle" font-family="'Inter',sans-serif" font-size="12.5" fill="#CBD5E1">Prev. Record</text>
+
+  <!-- CAMX v2: 93.43% -> y = 141.2, h = 168.8 -->
+  <rect x="475" y="141" width="94" height="169" rx="8" fill="url(#b4)"/>
+  <text x="522" y="131" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="15" font-weight="800" fill="#FDE047">93.43%</text>
+  <text x="522" y="334" text-anchor="middle" font-family="'Inter',sans-serif" font-size="13" font-weight="700" fill="#FDE047">CAMX v2 ★</text>
+
+  <!-- Right Insight Panel -->
+  <rect x="632" y="96" width="292" height="232" rx="14" fill="#0B1224" stroke="#1E293B"/>
+  <text x="654" y="128" font-family="'JetBrains Mono',monospace" font-size="12" font-weight="700" fill="#00FFCC" letter-spacing="1.2">KEY EMPIRICAL EDGE</text>
+
+  <rect x="654" y="144" width="248" height="54" rx="10" fill="#111C33" stroke="#334155"/>
+  <text x="670" y="166" font-family="'Inter',sans-serif" font-size="12" fill="#94A3B8">Previous SOTA Benchmark</text>
+  <text x="670" y="188" font-family="'JetBrains Mono',monospace" font-size="18" font-weight="700" fill="#A5B4FC">92.40%</text>
+
+  <rect x="654" y="210" width="248" height="60" rx="10" fill="#1A1708" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="670" y="232" font-family="'Inter',sans-serif" font-size="12" fill="#FDE68A">CAMX v2 (Dual Architecture)</text>
+  <text x="670" y="256" font-family="'JetBrains Mono',monospace" font-size="22" font-weight="800" fill="#FDE047">93.43%  <tspan font-size="13" fill="#00FFCC">(+1.03%)</tspan></text>
+
+  <text x="654" y="294" font-family="'Inter',sans-serif" font-size="12" fill="#94A3B8">Lower boundary label fluctuation &amp;</text>
+  <text x="654" y="312" font-family="'Inter',sans-serif" font-size="12" fill="#94A3B8">sharper discriminative feature focus.</text>
+
+  <text x="36" y="368" font-family="'JetBrains Mono',monospace" font-size="11" fill="#475569">Note: Y-axis zoomed (87%–95%) to highlight SOTA margin. Full training hyperparameters &amp; private code withheld for IP protection.</text>
+</svg>
