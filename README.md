@@ -161,13 +161,13 @@ $$\frac{\partial H}{\partial z_i} = p_i \big(H(p) - \log(p_i)\big), \qquad \frac
 This term directly penalizes high-entropy uncertainty on ambiguous borderline samples, encouraging decisive probability concentration.
 
 ### 5.3 Decision-Boundary Margin Gradient
-Define the classification margin between the true class probability $p_y$ and the strongest competing incorrect class $j^* = \arg\max_{j \neq y} p_j$:
+Define the classification margin between the true class probability $p_y$ and the strongest competing incorrect class $j^{\star} = \arg\max_{j \neq y} p_j$:
 
 $$M = p_y - \max_{j \neq y} p_j$$
 
 Whenever the margin constraint is violated ($\gamma - M > 0$), active boundary-repulsion gradients engage:
 
-$$\frac{\partial L_{\text{margin}}}{\partial z_y} = -\frac{\partial p_y}{\partial z_y}, \qquad \frac{\partial L_{\text{margin}}}{\partial z_{j^*}} = \frac{\partial p_{j^*}}{\partial z_{j^*}}$$
+$$\frac{\partial L_{\text{margin}}}{\partial z_y} = -\frac{\partial p_y}{\partial z_y}, \qquad \frac{\partial L_{\text{margin}}}{\partial z_{j^{\star}}} = \frac{\partial p_{j^{\star}}}{\partial z_{j^{\star}}}$$
 
 ### 5.4 Contrastive CAM Distance Gradient
 Let $c_i$ denote the Class Activation Map feature vector for sample $x_i$, with positive (same-label) pairs $P$ and negative (different-label) pairs $N$:
