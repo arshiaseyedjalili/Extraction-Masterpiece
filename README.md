@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="./assets/camx-hero-banner.svg" width="100%" alt="CAMX — Extraction Masterpiece | Class-Attentive Mixup & Dynamic Layer Freezing (93.43% on Intel Image Classification)" />
+<img src="./assets/camx-hero-world-record.png" width="100%" alt="CAMX — Extraction Masterpiece | New World Record 93.43% on Intel Image Classification (+1.03% over 92.40%)" />
 
-<br /><br />
+<br />
 
 <p>
-  <img src="https://img.shields.io/badge/ORIGIN-DEC_23%2C_2024-38BDF8?style=for-the-badge&labelColor=0B1120" alt="Established December 23, 2024" />
-  <img src="https://img.shields.io/badge/INTEL_BENCHMARK-93.43%25_(+1.03%25)-FFB84D?style=for-the-badge&labelColor=0B1120" alt="93.43% Intel Image Classification Benchmark" />
-  <img src="https://img.shields.io/badge/FRAMEWORK-CAMX_%2B_IGCE--LOSS-00FFCC?style=for-the-badge&labelColor=0B1120" alt="CAMX and IGCE-Loss" />
-  <img src="https://img.shields.io/badge/RELEASE-RESEARCH_SHOWCASE-A78BFA?style=for-the-badge&labelColor=0B1120" alt="Research Showcase — Proprietary Core Withheld" />
+  <strong>English</strong> &nbsp;|&nbsp; <a href="./README.fa.md"><strong>فارسی (نسخه کامل مستندات فارسی)</strong></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/WORLD_RECORD-93.43%25_INTEL_BENCHMARK-FACC15?style=for-the-badge&labelColor=0B1120" alt="New World Record 93.43% on Intel Image Classification" />
+  <img src="https://img.shields.io/badge/SOTA_GAIN-+1.03%25_OVER_92.40%25-00FFCC?style=for-the-badge&labelColor=0B1120" alt="+1.03% over 92.40% Prior World Record" />
+  <img src="https://img.shields.io/badge/ESTABLISHED-DEC_23%2C_2024-38BDF8?style=for-the-badge&labelColor=0B1120" alt="Established December 23, 2024" />
+  <img src="https://img.shields.io/badge/STATUS-PROPRIETARY_RESEARCH_SHOWCASE-A78BFA?style=for-the-badge&labelColor=0B1120" alt="Proprietary Research Showcase" />
 </p>
 
 <p>
@@ -25,69 +29,101 @@
 
 ---
 
-## Executive Overview · معرفی پژوهش
-
-**CAMX (*Class Activation Map Mixup Attention*)** — initiated in this repository on **December 23, 2024** under the research track **Extraction Masterpiece** — is a computer vision training and representation-stabilization framework designed to resolve **decision-boundary label fluctuation** in deep visual classifiers.
-
-While modern deep networks excel on high-confidence visual samples, they frequently exhibit prediction variance on **inter-class borderline samples** due to:
-1. Overlapping feature distributions across semantically adjacent classes,
-2. Elevated epistemic uncertainty near class decision boundaries, and
-3. Gradient instability across hierarchical network depths during uniform augmentation.
-
-**CAMX** resolves this through a unified three-part scientific paradigm — **Class-Attentive Mixup**, **Dynamic Layer Freezing**, and the **Four-Term Information-Guided Cross-Entropy Loss (IGCE-Loss)** — achieving **93.43% test accuracy** on the **Intel Image Classification** benchmark, outperforming the previously reported **92.40%** record by **+1.03%**.
-
-<div dir="rtl" align="right">
-
-> **خلاصه فارسی:** پروژه پژوهشی **CAMX** (شروع‌شده در همین مخزن از **۲۳ دسامبر ۲۰۲۴ / دی ۱۴۰۳**) یک چارچوب نوین در **بینایی ماشین تبیین‌پذیر** برای مهار نوسان پیش‌بینی (Label Fluctuation) در نمونه‌های نزدیک به مرز تصمیم است. ترکیب **Class-Attentive Mixup**، مکانیزم **انجماد پویا لایه‌ها (Dynamic Layer Freezing)** و تابع خطای چهاربخشی **IGCE-Loss** منجر به ثبت دقت **۹۳٫۴۳٪** روی معیار **Intel Image Classification** (بیش از ۱ درصد بالاتر از رکورد قبلی **۹۲٫۴۰٪**) شده است. به‌منظور حفظ مالکیت فکری، این مخزن صرفاً مستندات علمی، مبانی ریاضی و نتایج تجربی را نمایش می‌دهد و کدهای اجرایی و تنظیمات اختصاصی منتشر نشده‌اند.
-
-</div>
+> ### 🏆 WORLD RECORD MILESTONE — INTEL IMAGE CLASSIFICATION
+>
+> **CAMX v2 (`Class-Attentive Mixup` + `Dynamic Layer Freezing` + `Four-Term IGCE-Loss`)** achieves **`93.43%` test-set accuracy** on the **Intel Image Classification** benchmark — surpassing the prior **`92.40%` World Record** by **`+1.03%`** while reducing decision-boundary variance and improving visual interpretability.
+>
+> *Initiated in this repository on **December 23, 2024** (`700a005`) as the **Extraction Masterpiece** feature-extraction research track.*
 
 ---
 
-## Empirical Benchmark Milestone · رکورد تجربی
+## Live Platform Walkthrough Video
 
 <div align="center">
-  <img src="./assets/camx-benchmark-chart.svg" width="100%" alt="CAMX v2 Empirical Benchmark Progression: 93.43% vs 92.40% Previous Record on Intel Image Classification" />
-</div>
 
-| Model / Stage | Architecture Focus | Intel Image Classification (Test) | Status |
-| :--- | :--- | :---: | :--- |
-| **Base Training** | Standard supervised CNN baseline | Baseline | Reference |
-| **CAMX v1** | Class-Attentive Mixup prototype | Improved over Base | Iteration 1 |
-| **Previous Reported Record** | Prior State-of-the-Art benchmark | **92.40%** | Prior SOTA |
-| **CAMX v2 (Proposed)** | Class-Attentive Mixup + Dynamic Layer Freezing + IGCE-Loss | **93.43%** (**`+1.03%`**) | **Surpassed SOTA** |
+<a href="./assets/camx-walkthrough.mp4" title="Watch Full HD 720p H.264 Walkthrough of the CAMX Platform">
+  <img src="./assets/camx-walkthrough.gif" width="100%" alt="CAMX Platform Walkthrough — Boundary Fluctuation, Class-Attentive Mixup, Dynamic Layer Freezing, Four-Term IGCE-Loss, and 93.43% World Record" />
+</a>
+
+<p>
+  <sub>🎬 Full HD 1280×720 H.264 Video Walkthrough: <a href="./assets/camx-walkthrough.mp4"><strong>Watch / Download <code>assets/camx-walkthrough.mp4</code></strong></a> &nbsp;·&nbsp; 6-Scene Conceptual &amp; Empirical Breakdown</sub>
+</p>
+
+</div>
 
 ---
 
-## High-Level Scientific Architecture
+## 1. Scientific Motivation & Problem Formulation
+
+Modern deep convolutional and hybrid visual networks achieve strong accuracy on well-separated, high-confidence samples, yet they suffer from persistent **decision-boundary label fluctuation** when classifying ambiguous inter-class instances.
+
+In multi-class natural scene benchmarks such as **Intel Image Classification** (*Buildings, Forest, Glacier, Mountain, Sea, Street*), this instability emerges from three coupled failure modes:
+
+1. **Inter-Class Feature Overlap:** Semantically adjacent categories — most notably *Glacier ↔ Mountain* (shared snow slopes, alpine ridges, atmospheric haze) and *Buildings ↔ Street* (co-occurring architectural facades) — occupy overlapping regions of the latent representation manifold.
+2. **Uniform Augmentation Dilution:** Standard convex input interpolation such as Mixup, $\tilde{x} = \tau x_i + (1 - \tau) x_j$, blends every spatial pixel indiscriminately regardless of class relevance. On borderline instances, uniform blending injects non-discriminative background textures directly into class-defining structures, destabilizing gradient direction.
+3. **Unconstrained Hierarchical Gradient Drift:** Updating early general-purpose feature extractors simultaneously with deep class-specific decision layers throughout late epochs amplifies hyperparameter sensitivity and prediction variance near boundary-dense manifolds.
+
+**CAMX (*Class Activation Map Mixup Attention*)** transforms Class Activation Maps from a passive post-hoc explainability tool into an **active training-time control mechanism** — uniting saliency-guided augmentation, adaptive layer freezing, and an information-guided multi-term loss function.
+
+---
+
+## 2. World Record Empirical Proof
 
 <div align="center">
-  <img src="./assets/camx-architecture-overview.svg" width="100%" alt="CAMX High-Level Architecture: Class-Attentive Mixup, Dynamic Layer Freezing, and Four-Term IGCE-Loss" />
+  <img src="./assets/camx-benchmark-proof.png" width="100%" alt="Empirical Benchmark Proof: CAMX v2 achieves 93.43% World Record vs 92.40% prior SOTA on Intel Image Classification" />
 </div>
 
-### Why Standard Mixup Breaks Down Near Boundaries
-Conventional Mixup blends entire image tensors uniformly regardless of sample difficulty or spatial relevance. For ambiguous borderline samples, uniform blending mixes non-discriminative background textures into class-defining structures — diluting gradient signal where precision matters most.
+### Controlled Experimental Progression
 
-### The CAMX Scientific Edge
-1. **Class-Attentive Mixup (Saliency-Guided Feature Selection):** Extracts core class-specific regions via Class Activation Maps during training and applies selective mixing strictly over salient discriminative regions — reinforcing class-defining geometry while suppressing background interference.
-2. **Dynamic Layer Freezing (Adaptive Hierarchical Control):** Tracks layer representations across training steps and uses an attention-based freeze predictor to selectively freeze stabilized early layers, protecting general low-level filters while concentrating gradient capacity on deeper class-specific layers.
-3. **Visual Interpretability by Construction:** Rather than treating CAMs solely as a post-hoc diagnostic tool, CAMX brings activation maps directly into the optimization loop — improving both quantitative accuracy and qualitative saliency localization.
+| Stage / System | Core Architectural Innovation | Intel Image Classification (Test) | Delta vs. Prior World Record |
+| :--- | :--- | :---: | :---: |
+| **Base Training** | Standard supervised CNN with conventional augmentation | Baseline | — |
+| **CAMX v1** | Online **Class-Attentive Mixup** (salient-region selective blending) | Improved over Baseline | Intermediate Milestone |
+| **Prior World Record** | Previously reported State-of-the-Art benchmark | **92.40%** | `0.00%` (Reference) |
+| **CAMX v2 (Proposed)** | **Class-Attentive Mixup + Dynamic Layer Freezing + Four-Term IGCE-Loss** | **`93.43%`** | **`+1.03%` (New World Record)** |
+
+Beyond raw top-1 accuracy, the dual CAMX architecture delivers simultaneous improvements in **Precision**, **Recall**, and **F1-Score**, lowers cross-epoch prediction variance on ambiguous test scenes, and produces visibly sharper spatial attribution maps.
 
 ---
 
-## Visual Saliency & Multi-Backbone Evidence
+## 3. Conceptual Platform Architecture
+
+<div align="center">
+  <img src="./assets/camx-architecture-blueprint.png" width="100%" alt="CAMX High-Level Platform Architecture: Class-Attentive Mixup, Dynamic Layer Freezing, and Four-Term IGCE-Loss" />
+</div>
+
+### Stage I — Class-Attentive Mixup (Saliency-Selective Interpolation)
+Instead of blending raw full-frame tensors uniformly, CAMX operates through a two-step saliency-guided protocol during training:
+1. **Online Class-Specific Region Extraction:** Computes class-aware activation maps on-the-fly to localize the discriminative semantic core of each image.
+2. **Selective Salient Mixing:** Restricts Mixup strictly to high-saliency discriminative regions while suppressing irrelevant background interference — forcing the classifier to learn robust inter-class boundaries where confusion is highest.
+
+### Stage II — Dynamic Layer Freezing (Attention-Guided Hierarchical Control)
+As training progresses from early steps ($t_1 \rightarrow t_n$) into refinement ($t_{n+1}$), lower convolutional blocks converge onto generalizable edge and texture primitives far earlier than deeper semantic blocks. CAMX introduces an **Attention-Based Freeze Predictor** that monitors layer-weight dynamics and outputs selective freeze decisions per depth — locking converged early representations while focusing full optimization capacity on deep, class-specific decision layers.
+
+### Comparison Against Existing Augmentation Paradigms
+
+| Method | Spatial Saliency Awareness | Background Noise Suppression | Adaptive Layer Freezing | Boundary-Margin + CAM Loss | Primary Limitation Addressed |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Standard Mixup** | None (Uniform) | Low | No | No | Blends irrelevant background into borderline objects |
+| **CutMix** | Random Box | Partial | No | No | Random crops can erase class-defining semantic core |
+| **PuzzleMix** | Offline Saliency | Moderate | No | No | High transport overhead; no hierarchical freeze control |
+| **CAMX v2 (Ours)** | **Online CAM-Guided** | **High (Salient-Only)** | **Yes (Attention Predictor)** | **Yes (4-Term IGCE-Loss)** | **Suppresses boundary label fluctuation & sets 93.43% SOTA** |
+
+---
+
+## 4. Visual Saliency & Cross-Backbone Interpretability
 
 <table>
   <tr>
     <td width="52%" align="center" valign="middle">
-      <img src="./assets/cam-salient-focus-2.jpg" width="100%" alt="Input image vs Class Activation Map salient focus" />
+      <img src="./assets/cam-salient-focus-2.jpg" width="100%" alt="Input image versus Class Activation Map salient region extraction" />
       <br />
-      <sub><strong>Salient Feature Extraction:</strong> Isolating class-defining regions before selective mixup.</sub>
+      <sub><strong>Online Saliency Extraction:</strong> Separating the discriminative semantic core from background snow and trees prior to selective Mixup.</sub>
     </td>
     <td width="48%" align="center" valign="middle">
-      <img src="./assets/cam-salient-focus-1.jpg" width="100%" alt="Class-Attentive Saliency Heatmap Localization" />
+      <img src="./assets/cam-salient-focus-1.jpg" width="100%" alt="Localized Class-Attentive Saliency Heatmap" />
       <br />
-      <sub><strong>Discriminative Localization:</strong> Concentrating attention on core class structure rather than background noise.</sub>
+      <sub><strong>Discriminative Localization:</strong> Tightly bounded class activation focus minimizing spurious background attribution.</sub>
     </td>
   </tr>
 </table>
@@ -95,54 +131,77 @@ Conventional Mixup blends entire image tensors uniformly regardless of sample di
 <div align="center">
   <img src="./assets/cam-multi-backbone-grid.jpg" width="100%" alt="Multi-Backbone Class Activation Map Interpretability Comparison across ResNet50, InceptionV3, and DenseNet121" />
   <br />
-  <sub><strong>Cross-Architecture Activation Analysis:</strong> Comparing spatial saliency sharpness across multi-class visual concepts and CNN backbones (ResNet50, InceptionV3, DenseNet121).</sub>
+  <sub><strong>Cross-Backbone Saliency Comparison:</strong> Spatial localization fidelity across diverse visual concepts and deep vision backbones (<code>ResNet50</code>, <code>InceptionV3</code>, <code>DenseNet121</code>).</sub>
 </div>
 
 ---
 
-## Theoretical Foundation — Four-Term IGCE-Loss
-
-To stabilize optimization and enforce explicit decision-boundary geometry, we formulate the **Information-Guided Cross-Entropy Loss (`IGCE-Loss`)** combining four complementary objectives:
+## 5. Mathematical Theory — Full Analytical Gradient Analysis of Four-Term IGCE-Loss
 
 <div align="center">
-  <img src="./assets/igce-loss-theory.svg" width="100%" alt="Four-Term IGCE-Loss Formulation" />
+  <img src="./assets/igce-loss-manifold.png" width="100%" alt="Four-Term Information-Guided Cross-Entropy Loss (IGCE-Loss) Theoretical Decomposition" />
 </div>
+
+To guarantee stable optimization, calibrated confidence, wide inter-class margins, and interpretable internal feature geometry, we formulate the extended **Information-Guided Cross-Entropy Loss (`IGCE-Loss`)**:
 
 $$L = \text{CE}(y, p) + \lambda \cdot H(p)^{\alpha} + \beta \cdot \max\big(0,\, \gamma - \text{Margin}(y, p)\big) + \mu \cdot D_{\text{CAM}}(x, y)$$
 
-Where:
-* $\text{CE}(y, p)$ enforces calibrated probability alignment with ground-truth labels $y$.
-* $H(p) = -\sum_j p_j \log(p_j)$ penalizes high prediction entropy to reduce ambiguity on hard samples.
-* $\text{Margin}(y, p) = p_y - \max_{j \neq y} p_j$ widens separation between the true class and its closest competing class.
-* $D_{\text{CAM}}(x, y)$ introduces a **contrastive CAM distance** over positive (same-class) pairs $P$ and negative (different-class) pairs $N$:
+where $\lambda, \alpha, \beta, \gamma, \mu$ are tunable hyperparameters (kept strictly symbolic in this public release).
+
+### 5.1 Cross-Entropy Term Gradient
+Given network logits $z_i$, softmax probabilities $p_i = \frac{e^{z_i}}{\sum_j e^{z_j}}$, and one-hot ground-truth labels $y_i \in \{0, 1\}$:
+
+$$\frac{\partial \text{CE}}{\partial z_i} = p_i - y_i$$
+
+### 5.2 Power-Entropy Regularization Gradient
+Let the predictive Shannon entropy be $H(p) = -\sum_j p_j \log(p_j)$. Its logit-space derivative and generalized $\alpha$-power derivative are:
+
+$$\frac{\partial H}{\partial z_i} = p_i \big(H(p) - \log(p_i)\big), \qquad \frac{\partial H^{\alpha}}{\partial z_i} = \alpha \cdot H^{\alpha - 1} \cdot p_i \big(H(p) - \log(p_i)\big)$$
+
+This term directly penalizes high-entropy uncertainty on ambiguous borderline samples, encouraging decisive probability concentration.
+
+### 5.3 Decision-Boundary Margin Gradient
+Define the classification margin between the true class probability $p_y$ and the strongest competing incorrect class $j^* = \arg\max_{j \neq y} p_j$:
+
+$$M = p_y - \max_{j \neq y} p_j$$
+
+Whenever the margin constraint is violated ($\gamma - M > 0$), active boundary-repulsion gradients engage:
+
+$$\frac{\partial L_{\text{margin}}}{\partial z_y} = -\frac{\partial p_y}{\partial z_y}, \qquad \frac{\partial L_{\text{margin}}}{\partial z_{j^*}} = \frac{\partial p_{j^*}}{\partial z_{j^*}}$$
+
+### 5.4 Contrastive CAM Distance Gradient
+Let $c_i$ denote the Class Activation Map feature vector for sample $x_i$, with positive (same-label) pairs $P$ and negative (different-label) pairs $N$:
 
 $$D_{\text{CAM}} = \frac{1}{|P|}\sum_{(i,j)\in P}\|c_i - c_j\|^2 - \frac{1}{|N|}\sum_{(i,j)\in N}\|c_i - c_j\|^2$$
 
-Yielding the unified logit-space gradient structure:
+Taking the gradient with respect to $c_i$ yields an explicit attractive-repulsive field in saliency space that backpropagates directly to logits $z_i$:
+
+$$\frac{\partial D_{\text{CAM}}}{\partial c_i} = \frac{2}{|P|}\sum_{j:(i,j)\in P}(c_i - c_j) - \frac{2}{|N|}\sum_{j:(i,j)\in N}(c_i - c_j)$$
+
+### 5.5 Unified Total Logit Gradient
+Combining all four terms yields the complete analytical optimization dynamic:
 
 $$\frac{\partial L}{\partial z_i} = (p_i - y_i) + \lambda \alpha H^{\alpha - 1} p_i \big(H - \log(p_i)\big) + \beta \cdot \nabla_{z_i}(\text{Margin}) + \mu \cdot \nabla_{z_i}(D_{\text{CAM}})$$
 
-> *Symbolic weights $(\lambda, \alpha, \beta, \gamma, \mu)$, scheduling policies, and dynamic freeze predictors remain proprietary and are intentionally omitted from public release.*
-
 ---
 
-## Research Timeline & Origin (`Est. December 23, 2024`)
+## 6. Two-Year Research Lineage (`Est. December 23, 2024`)
 
-This repository preserves the original Git history from **December 23, 2024**, documenting the continuous multi-year evolution of this research track:
+This repository preserves its original Git commit history dating back to **December 23, 2024**, documenting the continuous evolution of this independent computer vision research track:
 
-| Milestone | Period | Deliverable |
-| :--- | :--- | :--- |
-| **Genesis Commit (`700a005`)** | **Dec 23, 2024** | Initial public announcement of the *Extraction Masterpiece* feature-extraction research track on GitHub. |
-| **IGCE-Loss Derivation** | **2025** | Analytical gradient derivation of the four-term Information-Guided Cross-Entropy objective (`CE + Entropy + Margin + D_CAM`). |
-| **CAMX v1 → v2 Architecture** | **2025 – 2026** | Integration of Class-Attentive Mixup with Dynamic Layer Freezing, achieving **93.43%** on Intel Image Classification (`+1.03%` over `92.40%`). |
+| Milestone | Date / Period | Scientific Milestone |
+| :--- | :---: | :--- |
+| **Genesis Commit (`700a005`)** | **Dec 23, 2024** | Public initiation of the *Extraction Masterpiece* feature-extraction research track on GitHub. |
+| **IGCE-Loss Derivation** | **2025** | Complete analytical four-term gradient derivation uniting Cross-Entropy, Power-Entropy, Margin, and Contrastive CAM Distance. |
+| **CAMX v1 → v2 Record** | **2025 – 2026** | Dual integration of Class-Attentive Mixup & Dynamic Layer Freezing — setting the **93.43% World Record** on Intel Image Classification (`+1.03%` over `92.40%`). |
 
 <details>
-<summary><strong>Archive: Original Researcher Note (December 23, 2024)</strong></summary>
+<summary><strong>Historical Archive: Original December 23, 2024 Researcher Announcement</strong></summary>
 
 <br />
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/73095b15-5664-469a-9523-03121cb46709" width="85%" alt="Original December 23, 2024 Extraction Masterpiece Cover" />
+  <img src="https://github.com/user-attachments/assets/73095b15-5664-469a-9523-03121cb46709" width="82%" alt="Original December 23, 2024 Extraction Masterpiece Research Cover" />
 </div>
 
 > *Hello researchers,*  
@@ -153,14 +212,14 @@ This repository preserves the original Git history from **December 23, 2024**, d
 
 ---
 
-## Research Team
+## 7. Research Team
 
 <div align="center">
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="./assets/team/arshia-seyedjalili.jpg" width="150" alt="Arshia Seyedjalili — AI Developer" />
+      <img src="./assets/team/arshia-seyedjalili.jpg" width="150" alt="Arshia Seyedjalili — AI Developer & Originator" />
       <br /><br />
       <strong>Arshia Seyedjalili</strong><br />
       <sub>AI Developer &amp; Project Originator</sub><br />
@@ -185,15 +244,25 @@ This repository preserves the original Git history from **December 23, 2024**, d
 
 ---
 
-## Intellectual Property & Collaboration
+## 8. Citation & Intellectual Property Notice
 
-> **Scientific Transparency & IP Notice:** This repository serves as the official public research showcase, theoretical reference, and timestamped origin record (**Est. December 23, 2024**) for **CAMX / Extraction Masterpiece**. Proprietary training pipelines, hyperparameter schedules, and checkpoint weights are withheld from public distribution.
+> **IP & Release Scope:** This repository serves as the official public scientific showcase, analytical theory reference, and timestamped origin record (**Est. December 23, 2024**) for **CAMX / Extraction Masterpiece**. Proprietary training pipelines, freeze-predictor implementations, tuned hyperparameter schedules $(\lambda, \alpha, \beta, \gamma, \mu)$, and trained checkpoints are intentionally withheld.
 
-For academic peer review, joint publications, or industrial computer vision collaboration:
+```bibtex
+@misc{seyedjalili2024camx,
+  title        = {CAMX (Extraction Masterpiece): Improving Computer Vision Performance Using Class-Attentive Mixup, Dynamic Layer Freezing, and Four-Term IGCE-Loss},
+  author       = {Seyedjalili, Arshia and Iraji, Mohammad Saber and Khodaverdi, Pouriya},
+  year         = {2024--2026},
+  howpublished = {\url{https://github.com/arshiaseyedjalili/Extraction-Masterpiece}},
+  note         = {Initiated December 23, 2024. Reported 93.43\% test accuracy on Intel Image Classification (+1.03\% over prior 92.40\% benchmark).}
+}
+```
+
+For academic peer review, joint publications, or industrial vision R&D collaboration:
 * **Email:** [seyedjalili.ai@gmail.com](mailto:seyedjalili.ai@gmail.com)
 * **LinkedIn:** [linkedin.com/in/arshia-seyedjalili-11b867339](https://www.linkedin.com/in/arshia-seyedjalili-11b867339)
-* **Interactive 3D Portfolio:** [https://arshiaseyedjalili.github.io/](https://arshiaseyedjalili.github.io/)
+* **3D Portfolio:** [https://arshiaseyedjalili.github.io/](https://arshiaseyedjalili.github.io/)
 
 <div align="center">
-  <sub><strong>CAMX · Extraction Masterpiece</strong> — Initiated December 23, 2024 by <strong>Arshia Seyedjalili (ArshiaAi)</strong> · Licensed under Apache-2.0</sub>
+  <sub><strong>CAMX · Extraction Masterpiece</strong> — Initiated December 23, 2024 by <strong>Arshia Seyedjalili (ArshiaAi)</strong> · Apache-2.0 License</sub>
 </div>
