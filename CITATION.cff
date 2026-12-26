@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "CAMX (Extraction Masterpiece): Class-Attentive Mixup, Dynamic Layer Freezing & Four-Term IGCE-Loss"
+message: "If you use this software or research in your work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Seyedjalili"
+    given-names: "Arshia"
+    alias: "ArshiaAi"
+    email: "seyedjalili.ai@gmail.com"
+    affiliation: "University of Tehran / Ayandeh.ai"
+repository-code: "https://github.com/arshiaseyedjalili/Extraction-Masterpiece"
+url: "https://github.com/arshiaseyedjalili/Extraction-Masterpiece"
+abstract: "Computer vision training framework uniting online Class-Attentive Mixup, attention-guided Dynamic Layer Freezing, and Four-Term IGCE-Loss, achieving 93.43% test accuracy on Intel Image Classification (+1.03% over prior 92.40% record)."
+keywords:
+  - "computer-vision"
+  - "mixup"
+  - "dynamic-layer-freezing"
+  - "deep-learning"
+  - "sota"
+license: MIT
+version: "1.0.0"
+date-released: "2024-12-23"
