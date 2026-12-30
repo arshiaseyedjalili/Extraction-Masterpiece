@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="extraction-masterpiece 2026 semantic architectural logotype">
+  <defs>
+    <linearGradient id="bg-extraction-masterpiece" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+    <linearGradient id="gold-extraction-masterpiece" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="48%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#92660A"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" fill="url(#bg-extraction-masterpiece)"/>
+  
+  <g transform="translate(56, 60)">
+    
+        <!-- Left-to-right heavy optical slab with upper freeze notch -->
+        <path d="M 12 14 L 44 14 L 44 24 L 36 24 L 36 30 L 48 30 L 108 106 L 76 106 L 12 14 Z" fill="#F5F4F0" opacity="0.92"/>
+        <!-- Right-to-left intersecting optical slab with mirror freeze notch -->
+        <path d="M 108 14 L 76 14 L 76 24 L 84 24 L 84 30 L 72 30 L 12 106 L 44 106 L 108 14 Z" fill="#F5F4F0" opacity="0.65"/>
+        <!-- Optical separation hairlines -->
+        <polygon points="60,28 84,60 60,92 36,60" fill="#09090B"/>
+        <!-- Radiant spun-gold Grad-CAM Saliency Diamond locked at center -->
+        <polygon points="60,33 79,60 60,87 41,60" fill="url(#gold-extraction-masterpiece)"/>
+        <polygon points="60,33 79,60 60,60" fill="#FEF08A" opacity="0.35"/>
+  </g>
+  <g transform="translate(216, 0)">
+    
+        <text x="0" y="128" fill="#F5F4F0" font-family="'Bricolage Grotesque', sans-serif" font-size="56" font-weight="700" letter-spacing="6">CAM</text>
+        <text x="164" y="128" fill="url(#gold-extraction-masterpiece)" font-family="'Bricolage Grotesque', sans-serif" font-size="56" font-weight="700" letter-spacing="6">X</text>
+        <text x="226" y="126" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="500" letter-spacing="1.8">93.43% WR</text>
+        <line x1="0" y1="146" x2="420" y2="146" stroke="#F5F4F0" stroke-opacity="0.16" stroke-width="1"/>
+        <text x="0" y="170" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.8">CLASS-ATTENTIVE MIXUP · DYNAMIC FREEZING · IGCE</text>
+  </g>
+</svg>

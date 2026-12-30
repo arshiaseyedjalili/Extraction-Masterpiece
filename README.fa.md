@@ -1,5 +1,14 @@
 <div align="center">
 
+<!-- WATCHTOWER_2026_LOGO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/camx-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/camx-logo-light.svg" />
+  <img alt="CAMX (Extraction Masterpiece) — 2026 Semantic Architectural Logotype" src="./assets/camx-logo-dark.svg" width="540" />
+</picture>
+<br />
+
+
 <img src="./assets/camx-hero-world-record.png" width="100%" alt="CAMX — Extraction Masterpiece | رکورد جهانی ۹۳٫۴۳٪ در معیار Intel Image Classification" />
 
 <br />
