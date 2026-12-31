@@ -66,6 +66,13 @@
 
 Modern deep convolutional and hybrid visual networks achieve strong accuracy on well-separated, high-confidence samples, yet they suffer from persistent **decision-boundary label fluctuation** when classifying ambiguous inter-class instances.
 
+
+---
+
+## Contributing
+
+Contributions are welcome! Start with a [good first issue](https://github.com/arshiaseyedjalili/Extraction-Masterpiece/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), read [CONTRIBUTING.md](CONTRIBUTING.md), and join [Discussions](https://github.com/arshiaseyedjalili/Extraction-Masterpiece/discussions). Comment on an issue to claim it before opening a pull request.
+
 In multi-class natural scene benchmarks such as **Intel Image Classification** (*Buildings, Forest, Glacier, Mountain, Sea, Street*), this instability emerges from three coupled failure modes:
 
 1. **Inter-Class Feature Overlap:** Semantically adjacent categories — most notably *Glacier ↔ Mountain* (shared snow slopes, alpine ridges, atmospheric haze) and *Buildings ↔ Street* (co-occurring architectural facades) — occupy overlapping regions of the latent representation manifold.
