@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a bug in CAMX
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (dataset, seed, command)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior or metric
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (OS, Python, PyTorch, GPU)
